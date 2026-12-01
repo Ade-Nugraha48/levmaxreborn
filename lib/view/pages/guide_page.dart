@@ -6,6 +6,7 @@ import '../../core/constants/app_text_styles.dart';
 /// Screen 12: System Codex (Guide Page)
 /// Comprehensive reference for 6 Stats Acquisition, Rank Progression,
 /// Strata Tiers, and Inactivity Penalties.
+// Halaman statis System Codex (StatelessWidget - Modul 2 & 3): panduan stat, rank, strata, dan aturan penalti
 class GuidePage extends StatelessWidget {
   const GuidePage({super.key});
 

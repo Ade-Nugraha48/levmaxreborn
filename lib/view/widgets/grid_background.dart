@@ -3,6 +3,7 @@ import '../../core/constants/app_colors.dart';
 
 /// Subtle Architectural Grid Overlay
 /// Paints subtle 32x32px hairlines matching Google Stitch background style.
+// Widget pembungkus latar belakang pola grid 32x32px menggunakan CustomPainter
 class GridBackground extends StatelessWidget {
   final Widget child;
 

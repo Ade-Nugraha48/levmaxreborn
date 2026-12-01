@@ -9,6 +9,7 @@ import '../../service/hive_service.dart';
 
 /// Screen 13: Edit Profile Page
 /// Allows changing avatar photo (via image_picker), username, and security password.
+// Halaman Edit Profile: ubah foto profil (image_picker), username (re-key Hive), dan password dengan validasi form (Modul 2, 3, 6)
 class EditProfilePage extends StatefulWidget {
   const EditProfilePage({super.key});
 

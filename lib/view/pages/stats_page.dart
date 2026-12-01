@@ -15,6 +15,7 @@ import '../widgets/growth_line_chart.dart';
 /// Screen 5 & 6: Stats Page with 2 Sub-Tabs:
 /// - Sub-Tab 0: ATTRIBUTES (Radar chart, 2x3 matrix, and deletable quest logs)
 /// - Sub-Tab 1: SEJARAH (Growth trajectory, 2x2 lifetime records, workout cumulative, and rank chronicle)
+// Halaman Stats (Tab 2): menampilkan Radar Chart, matriks Strata, arsip log Hive yang bisa dihapus, & grafik Sejarah (Modul 2, 6, 8)
 class StatsPage extends StatelessWidget {
   const StatsPage({super.key});
 

@@ -3,6 +3,7 @@ import '../core/constants/hive_boxes.dart';
 
 part 'grooming_item_model.g.dart';
 
+// Model Hive untuk checklist Daily Grooming dengan operasi CRUD penuh (Modul 6: TypeId 2)
 @HiveType(typeId: HiveBoxes.groomingItemTypeId)
 class GroomingItemModel extends HiveObject {
   @HiveField(0)

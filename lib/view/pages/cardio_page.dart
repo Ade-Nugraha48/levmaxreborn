@@ -13,6 +13,7 @@ import '../widgets/grid_background.dart';
 /// real-time Open-Meteo weather HUD, GPS tracking with distanceFilter: 5m,
 /// anti-cheat protection (<= 24 km/h), demo simulation (+500m), and telemetry drawer.
 /// Conforms to `stitch_exports/02_cardio_tracking.html` and `docs/design_blueprint.md`.
+// Halaman Map & Cardio (Tab 1): menggabungkan FlutterMap (OpenStreetMap), GPS LBS (Modul 7), dan Cuaca API (Modul 5)
 class CardioPage extends StatelessWidget {
   const CardioPage({super.key});
 

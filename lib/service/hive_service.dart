@@ -13,9 +13,11 @@ class HiveService {
 
   /// Initializes Hive and registers all 4 type adapters
   static Future<void> init() async {
+    // Inisialisasi direktori penyimpanan Hive di perangkat (Modul 6)
     await Hive.initFlutter();
 
     // Register TypeAdapters (Ids 0..3)
+    // Daftarkan TypeAdapter agar Hive bisa serialisasi/deserialisasi class Dart custom
     if (!Hive.isAdapterRegistered(HiveBoxes.userTypeId)) {
       Hive.registerAdapter(UserModelAdapter());
     }
@@ -30,6 +32,7 @@ class HiveService {
     }
 
     // Open all 4 boxes
+    // Buka keempat Box (setara tabel NoSQL) agar siap diakses secara sinkron lewat getter
     await Hive.openBox<UserModel>(HiveBoxes.users);
     await Hive.openBox<QuestLogModel>(HiveBoxes.questLogs);
     await Hive.openBox<GroomingItemModel>(HiveBoxes.groomingItems);

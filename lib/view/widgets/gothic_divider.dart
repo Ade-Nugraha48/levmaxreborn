@@ -3,6 +3,7 @@ import '../../core/constants/app_colors.dart';
 
 /// Architectural Gothic Hairline Divider with Neon Pink Diamond Segmenter
 /// Conforms to `docs/style.md` and Google Stitch export blueprints.
+// Widget pemisah horizontal bergaya neo-gothic dengan aksen berlian di tengah
 class GothicDivider extends StatelessWidget {
   final double width;
   final double diamondSize;

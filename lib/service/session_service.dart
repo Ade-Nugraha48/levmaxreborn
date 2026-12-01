@@ -2,6 +2,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// SharedPreferences Session Manager
 /// Conforms to `docs/database_schema.md` Section 1.
+// Menyimpan data key-value ringan (status login, username aktif, toggle setting, dan akumulasi lifetime) (Modul 6)
 class SessionService {
   SessionService._();
 

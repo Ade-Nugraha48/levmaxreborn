@@ -3,6 +3,7 @@ import 'user_model.dart';
 import 'quest_log_model.dart';
 
 /// Achievement Model for Profile & Achievements Page
+// Model kalkulasi dinamis untuk mengecek progres 8 achievement berdasarkan UserModel & QuestLogModel
 class AchievementModel {
   final String id;
   final String title;

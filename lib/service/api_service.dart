@@ -8,8 +8,10 @@ import '../model/weather_model.dart';
 /// Conforms to `docs/api_spec.md` (Module 5).
 /// All public endpoints without API key, with 8-second timeout and offline fallback.
 class ApiService {
+  // Endpoint publik tanpa API key: mengambil quote acak dan cuaca real-time
   static const String quoteApiUrl = 'https://dummyjson.com/quotes/random';
   static const String weatherApiBaseUrl = 'https://api.open-meteo.com/v1/forecast';
+  // Batas waktu tunggu request agar UI tidak menggantung jika koneksi lambat
   static const Duration timeoutDuration = Duration(seconds: 8);
 
   /// Offline fallback quotes with discipline and self-mastery themes
@@ -56,18 +58,22 @@ class ApiService {
   Future<QuoteModel> fetchDailyQuote({http.Client? client}) async {
     final httpClient = client ?? http.Client();
     try {
+      // Tahap Fetch (Modul 5): HTTP GET async dengan timeout 8 detik
       final response = await httpClient
           .get(Uri.parse(quoteApiUrl))
           .timeout(timeoutDuration);
 
       if (response.statusCode == 200) {
+        // Tahap Parse: ubah JSON string menjadi Map lalu konversi ke QuoteModel via fromJson
         final Map<String, dynamic> data =
             jsonDecode(response.body) as Map<String, dynamic>;
         return QuoteModel.fromJson(data);
       } else {
+        // Jika status bukan 200, pakai quote cadangan offline agar UI tetap tampil
         return getRandomFallbackQuote();
       }
     } catch (_) {
+      // Menangani error jaringan/timeout tanpa crash
       return getRandomFallbackQuote();
     } finally {
       if (client == null) {
@@ -85,6 +91,7 @@ class ApiService {
   }) async {
     final httpClient = client ?? http.Client();
     try {
+      // Mengirim koordinat GPS ke Open-Meteo API untuk mendapat cuaca terkini
       final uri = Uri.parse(
         '$weatherApiBaseUrl?latitude=$latitude&longitude=$longitude&current_weather=true',
       );

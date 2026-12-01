@@ -18,6 +18,7 @@ class LevelUpResult {
 /// Pure Game Logic & Stat Calculator
 /// Single source of truth for EXP quadratic curve, Rank progression, Strata, and Penalties.
 /// Conforms to `docs/prd.md`.
+// Kumpulan fungsi murni (tanpa UI/database) untuk hitung kurva EXP kuadratik, Strata, Rank, Penalti, & Pace
 class StatCalculator {
   StatCalculator._();
 

@@ -14,6 +14,7 @@ class GroomingController extends GetxController {
   static GroomingController get to => Get.find<GroomingController>();
 
   /// Observable list of user's grooming items
+  // List reaktif (RxList) dari GetX: setiap tambah/edit/toggle/hapus otomatis merender ulang checklist UI
   final RxList<GroomingItemModel> items = <GroomingItemModel>[].obs;
 
   /// Observable loading state

@@ -3,6 +3,8 @@ import '../core/constants/hive_boxes.dart';
 
 part 'quest_log_model.g.dart';
 
+// Model Hive untuk menyimpan riwayat quest yang telah selesai (Modul 6: TypeId 1)
+// Digunakan oleh StatsPage (tab Attributes & Sejarah) serta evaluasi Achievement
 @HiveType(typeId: HiveBoxes.questLogTypeId)
 class QuestLogModel extends HiveObject {
   @HiveField(0)

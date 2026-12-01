@@ -10,6 +10,7 @@ import '../widgets/quest_card.dart';
 
 /// Screen 3: Home Page (Mobile Tab 0)
 /// Conforms to `stitch_exports/05_home.html` and `docs/design_blueprint.md`.
+// Halaman utama (Tab 0): merakit Status HUD, Quote API, dan daftar Quest harian yang diurutkan aktif-dulu (Modul 2 & 8)
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 
@@ -19,6 +20,7 @@ class HomePage extends StatelessWidget {
     final questController = QuestController.to;
 
     // Check for HP warning or Penalty notification after build
+    // Menjalankan dialog peringatan penalti setelah frame UI selesai dirender agar tidak error context
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (questController.hasHpWarning.value) {
         questController.hasHpWarning.value = false;

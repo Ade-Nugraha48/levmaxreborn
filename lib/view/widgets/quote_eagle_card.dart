@@ -6,6 +6,7 @@ import '../../core/constants/app_text_styles.dart';
 
 /// Quote of the Day HUD Card featuring Cyberpunk Eagle Sigil
 /// Conforms to `stitch_exports/05_home.html` and `docs/api_spec.md`.
+// Widget kartu Quote harian dari REST API (Modul 5 & 8): menampilkan loading indicator lalu teks quote; tap untuk refresh
 class QuoteEagleCard extends StatelessWidget {
   const QuoteEagleCard({super.key});
 

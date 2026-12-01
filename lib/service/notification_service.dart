@@ -55,9 +55,11 @@ class NotificationService {
   static const int idDailyReminder = 201;
 
   /// Initializes plugin and timezone databases
+  // Konfigurasi awal notifikasi lokal + timezone + izin Android 13+ (Modul 7)
   static Future<void> init() async {
     if (_isInitialized) return;
 
+    // Saat unit test berjalan, lewati pemanggilan plugin native agar tidak crash tanpa device
     if (_isInTest) {
       _isInitialized = true;
       return;
@@ -128,6 +130,7 @@ class NotificationService {
 
       const notificationDetails = NotificationDetails(android: androidDetails);
 
+      // Menampilkan notifikasi langsung saat event terjadi (Immediate Notification - Modul 7)
       await _plugin.show(id, title, body, notificationDetails);
     } catch (_) {
       // Headless or test environment fallback
@@ -223,6 +226,7 @@ class NotificationService {
 
       final scheduledTime = _nextInstanceOfHour(hour, minute);
 
+      // Menjadwalkan notifikasi harian berulang di jam yang sama walau app ditutup (Scheduled Notification - Modul 7)
       await _plugin.zonedSchedule(
         idDailyReminder,
         'DAILY SYSTEM REMINDER',

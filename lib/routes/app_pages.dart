@@ -13,11 +13,14 @@ import '../view/pages/achievements_page.dart';
 import '../view/pages/edit_profile_page.dart';
 
 /// App Pages Configuration with Bindings
+// Peta seluruh halaman dan Binding-nya (Modul 8: GetPage), dipanggil GetMaterialApp
 class AppPages {
   AppPages._();
 
+  // Rute pertama saat aplikasi dibuka (cek sesi login di SplashPage)
   static const String initial = AppRoutes.splash;
 
+  // Setiap GetPage menghubungkan nama route -> widget halaman -> controller via binding
   static final List<GetPage> pages = [
     GetPage(
       name: AppRoutes.splash,

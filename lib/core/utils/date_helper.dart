@@ -1,6 +1,7 @@
 import 'package:intl/intl.dart';
 
 /// Date and Time Helper Functions for Daily Reset and History Chronology
+// Utility format tanggal (YYYY-MM-DD) & selisih hari untuk logika reset harian dan streak
 class DateHelper {
   DateHelper._();
 

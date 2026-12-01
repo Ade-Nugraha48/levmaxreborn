@@ -18,12 +18,14 @@ class SplashPage extends StatefulWidget {
 }
 
 class _SplashPageState extends State<SplashPage> {
+  // Menjalankan pengecekan sesi otomatis sekali saat SplashPage pertama kali dimuat (Modul 5 & 6)
   @override
   void initState() {
     super.initState();
     _checkAutoLogin();
   }
 
+  // Membaca flag isLoggedIn dari SharedPreferences lalu validasi user ke Hive sebelum redirect (Modul 4 & 6)
   Future<void> _checkAutoLogin() async {
     await Future.delayed(const Duration(milliseconds: 900));
 

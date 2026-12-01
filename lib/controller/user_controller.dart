@@ -15,6 +15,7 @@ import 'stats_controller.dart';
 class UserController extends GetxController {
   static UserController get to => Get.find<UserController>();
 
+  // State reaktif nullable (Rxn) berisi profil user aktif; perubahan di sini otomatis memperbarui Home, Stats, & Profile (Modul 8)
   final Rxn<UserModel> user = Rxn<UserModel>();
 
   UserModel? get currentUser => user.value;
@@ -56,6 +57,7 @@ class UserController extends GetxController {
   }
 
   /// Saves current user changes to Hive box and refreshes reactive listeners
+  // Persist perubahan HiveObject ke disk lalu panggil user.refresh() agar UI Obx ikut ter-update
   Future<void> saveUser() async {
     if (user.value != null) {
       await user.value!.save();

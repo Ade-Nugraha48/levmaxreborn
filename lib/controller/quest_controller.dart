@@ -76,6 +76,7 @@ class QuestItemData {
 class QuestController extends GetxController {
   static QuestController get to => Get.find<QuestController>();
 
+  // State harian quest, teks hitung mundur reset tengah malam, dan flag dialog penalti
   final Rxn<DailyQuestStateModel> dailyQuest = Rxn<DailyQuestStateModel>();
   final RxString resetCountdown = 'RESET 00:00:00'.obs;
   final RxBool hasHpWarning = false.obs;
@@ -84,6 +85,7 @@ class QuestController extends GetxController {
 
   Timer? _countdownTimer;
 
+  // Saat controller aktif: cek apakah hari sudah berganti (reset/penalti/streak) dan jalankan timer mundur
   @override
   void onInit() {
     super.onInit();
@@ -91,6 +93,7 @@ class QuestController extends GetxController {
     _startCountdownTimer();
   }
 
+  // Wajib membatalkan Timer saat controller dihapus agar tidak terjadi memory leak (Modul 8: onClose)
   @override
   void onClose() {
     _countdownTimer?.cancel();
@@ -365,6 +368,7 @@ class QuestController extends GetxController {
   }
 
   /// Dispatches navigation based on quest card tap
+  // Navigasi ke halaman eksekusi quest: Cardio pindah tab Map, lainnya via Named Route + arguments (Modul 8)
   void handleQuestTap(QuestItemData quest) {
     if (quest.type == QuestType.cardio) {
       NavigationController.to.switchToMap();

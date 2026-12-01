@@ -11,6 +11,7 @@ import '../widgets/grid_background.dart';
 /// Provides Full Hive CRUD for daily grooming checklist rituals,
 /// dynamic rank-based minimum quota validation, and quest submission.
 /// Conforms to `docs/design_blueprint.md` (Screen 11), `docs/style.md`, and `stitch_exports/12_daily_grooming.html`.
+// Halaman Daily Grooming (Modul 6 & 8): antarmuka CRUD penuh (Tambah, Ceklis, Edit, Hapus) yang terhubung ke GroomingController & Hive
 class GroomingDetailPage extends StatelessWidget {
   const GroomingDetailPage({super.key});
 

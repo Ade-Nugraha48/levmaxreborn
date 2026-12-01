@@ -8,6 +8,7 @@ import 'gothic_divider.dart';
 
 /// Player Status HUD Card (Upper Focus: 38.2% of Golden Ratio)
 /// Conforms strictly to Stitch `05_home.html` and `docs/design_blueprint.md`.
+// Widget reusable kartu status pemain (Modul 2 & 8): membungkus UI dengan Obx() agar HP, EXP, Level, & Rank update otomatis
 class PlayerStatusCard extends StatelessWidget {
   const PlayerStatusCard({super.key});
 

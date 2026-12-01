@@ -36,6 +36,7 @@ class AchievementDefinition {
 
 /// Game Configuration & Balancing Table
 /// Single Source of Truth for EXP, Ranks, Strata, and Progressive Overload (`docs/prd.md`).
+// Konstanta aturan game: nilai EXP, penalti HP, daftar gerakan, target tiap Rank, dan daftar Achievement
 class GameConfig {
   GameConfig._();
 

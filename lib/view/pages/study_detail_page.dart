@@ -10,6 +10,7 @@ import '../widgets/grid_background.dart';
 
 /// Screen 10: Study Lock-In Quest Page with Strict Penalty Protocol
 /// Conforms to `stitch_exports/11_study_lock_in.html` and `docs/design_blueprint.md`.
+// Halaman eksekusi Study Lock-In (Modul 3): memakai WidgetsBindingObserver untuk mendeteksi jika user keluar aplikasi > 10 detik
 class StudyDetailPage extends StatefulWidget {
   const StudyDetailPage({super.key});
 

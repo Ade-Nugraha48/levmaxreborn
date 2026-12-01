@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 /// Minimalist Neo-Gothic Cyberpunk Pink Color Palette
 /// As defined in `docs/style.md` and `docs/design_blueprint.md`.
+// Palet warna terpusat (Void Black, Neon Pink, Electric Cyan, warna stat, strata, rank, dan streak)
 class AppColors {
   AppColors._();
 

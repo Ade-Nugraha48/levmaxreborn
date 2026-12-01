@@ -22,6 +22,7 @@ class CardioController extends GetxController {
   final ApiService _apiService = ApiService();
 
   // Reactive State
+  // Variabel reaktif untuk status tracking GPS, rute polyline di peta, pace, cuaca API, dan peringatan anti-cheat
   final RxBool isTracking = false.obs;
   final RxBool isPaused = false.obs;
   final RxDouble distanceMeters = 0.0.obs;
@@ -38,6 +39,7 @@ class CardioController extends GetxController {
   StreamSubscription<Position>? _positionSubscription;
   DateTime? _lastWaypointTime;
 
+  // Saat CardioController dibuat: langsung ambil data cuaca API (Modul 5) & posisi GPS awal (Modul 7)
   @override
   void onInit() {
     super.onInit();
@@ -45,6 +47,7 @@ class CardioController extends GetxController {
     _initInitialPosition();
   }
 
+  // Pastikan timer durasi dan stream GPS dihentikan saat controller ditutup agar baterai tidak boros
   @override
   void onClose() {
     _timer?.cancel();

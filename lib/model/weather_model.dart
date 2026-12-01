@@ -1,5 +1,6 @@
 /// Real-Time Weather Data Model
 /// Conforms to Open-Meteo REST API specification in `docs/api_spec.md` (Module 5).
+// Model untuk menampung data cuaca real-time dari API Open-Meteo beserta fallback offline-nya
 class WeatherModel {
   final double temperature;
   final double windSpeed;

@@ -4,6 +4,7 @@ import '../constants/app_text_styles.dart';
 
 /// Minimalist Neo-Gothic Cyberpunk Void Black Theme
 /// Conforms to `docs/style.md` and Golden Ratio sharp architectural borders.
+// Konfigurasi ThemeData global (warna background, AppBar, InputField, tombol, dan BottomNav) untuk GetMaterialApp
 class AppTheme {
   AppTheme._();
 

@@ -4,6 +4,8 @@ import '../core/utils/stat_calculator.dart';
 
 part 'user_model.g.dart';
 
+// Model Hive untuk data profil & progresi pemain (Modul 3 Model OOP + Modul 6 HiveObject)
+// TypeId 0 harus unik dan cocok dengan file generate user_model.g.dart
 @HiveType(typeId: HiveBoxes.userTypeId)
 class UserModel extends HiveObject {
   @HiveField(0)

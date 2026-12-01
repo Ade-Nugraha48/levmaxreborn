@@ -1,5 +1,6 @@
 /// Centralized Route Constants for GetX Navigation
 /// Conforms to `docs/folder_structure.md` and `docs/design_blueprint.md`.
+// Wadah konstanta nama rute (Modul 8: Named Routes) agar tidak typo string saat navigasi
 class AppRoutes {
   AppRoutes._();
 

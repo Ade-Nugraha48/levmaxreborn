@@ -17,6 +17,7 @@ import '../widgets/streak_flame_badge.dart';
 /// Provides operative identity, streak telemetry, Achievements entry,
 /// Edit Profile entry, 19:00 Daily Reminder toggle, Collapsible Developer Demo Console,
 /// and session logout.
+// Halaman Profile (Tab 3): identitas user, switch Daily Reminder 19:00 (Modul 7), Developer Demo Console, dan Logout (Modul 4 & 6)
 class ProfilePage extends StatefulWidget {
   const ProfilePage({super.key});
 

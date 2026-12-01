@@ -7,6 +7,7 @@ import '../../model/user_model.dart';
 
 /// Screen 5: Hexagonal Radar Chart displaying the 6 Core Attributes
 /// (STR, END, SPD, INT, WIL, APP) with dynamic limit-break scaling.
+// Widget grafik radar heksagonal 6 atribut menggunakan package fl_chart
 class StatRadarChart extends StatelessWidget {
   final UserModel user;
 

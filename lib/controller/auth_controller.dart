@@ -11,15 +11,19 @@ import '../core/constants/game_config.dart';
 import '../core/utils/date_helper.dart';
 
 /// Authentication Controller managing Login, Register, Session, and Auto-login
+// Controller autentikasi (Modul 3, 6, 8): memisahkan logika validasi, Hive user, dan session dari UI Login/Register
 class AuthController extends GetxController {
+  // Shorthand Get.find() agar bisa dipanggil dari mana saja lewat AuthController.to
   static AuthController get to => Get.find<AuthController>();
 
   // Text Editing Controllers
+  // Mengambil teks input user dari TextField di LoginPage & RegisterPage (Modul 3)
   final usernameController = TextEditingController();
   final passwordController = TextEditingController();
   final confirmPasswordController = TextEditingController();
 
   // Reactive State
+  // Variabel reaktif (.obs) GetX (Modul 8): saat nilainya berubah, UI di dalam Obx() otomatis ter-update
   final RxBool isPasswordVisible = false.obs;
   final RxBool isConfirmPasswordVisible = false.obs;
   final RxBool consentAgreed = false.obs;
@@ -68,6 +72,7 @@ class AuthController extends GetxController {
 
     isLoading.value = true;
     try {
+      // Cek kredensial langsung ke Hive Box 'users' menggunakan username sebagai key (Modul 6)
       final user = HiveService.usersBox.get(username);
       if (user == null || user.password != password) {
         errorMessage.value = 'ACCESS DENIED: INVALID CREDENTIALS';
@@ -76,9 +81,11 @@ class AuthController extends GetxController {
       }
 
       // Valid session
+      // Simpan status login di SharedPreferences agar auto-login berfungsi saat app dibuka ulang
       await SessionService.setIsLoggedIn(true);
       await SessionService.setActiveUsername(username);
 
+      // Muat data UserModel ke UserController lalu pindah ke MainShellPage sambil menghapus stack Login (Modul 8)
       UserController.to.loadUser(username);
       clearInputs();
       Get.offAllNamed(AppRoutes.main);
@@ -160,9 +167,11 @@ class AuthController extends GetxController {
       );
 
       // Save user to Hive usersBox
+      // Simpan objek user baru ke Hive dengan key = username (Modul 6)
       await HiveService.usersBox.put(username, newUser);
 
       // Seed 5 default grooming items
+      // Isi 5 checklist grooming bawaan ke Hive untuk user yang baru mendaftar
       for (int i = 0; i < GameConfig.defaultGroomingItems.length; i++) {
         final title = GameConfig.defaultGroomingItems[i];
         final item = GroomingItemModel(
@@ -205,6 +214,7 @@ class AuthController extends GetxController {
   }
 
   /// Handles User Logout
+  // Hapus sesi SharedPreferences, kosongkan state user, lalu reset route ke halaman Login
   Future<void> logout() async {
     await SessionService.clearSession();
     UserController.to.user.value = null;

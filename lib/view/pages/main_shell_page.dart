@@ -11,6 +11,7 @@ import 'profile_page.dart';
 /// Main Shell Page containing IndexedStack for the 4 core tabs
 /// and custom Neo-Gothic Cyberpunk Bottom Navigation Bar.
 /// Conforms to `stitch_exports/05_home.html` and `docs/user_flow.md`.
+// Kerangka navigasi utama 4 tab (Home, Map, Stats, Profile) memakai IndexedStack agar state tiap tab tetap terjaga saat pindah tab (Modul 4)
 class MainShellPage extends StatelessWidget {
   const MainShellPage({super.key});
 

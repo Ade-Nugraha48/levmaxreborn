@@ -8,6 +8,7 @@ import '../../core/constants/app_text_styles.dart';
 /// - Active: Broken-white left stick bar, glowing title, separated colored reward badges.
 /// - Done: Sinks to bottom, 45% dimmed opacity, strikethrough, DONE badge, muted reward badges.
 /// Conforms to `stitch_exports/05_home.html` and `docs/style.md`.
+// Widget reusable kartu item Quest harian (Modul 2): tampilan berbeda antara quest aktif vs selesai (DONE)
 class QuestCard extends StatelessWidget {
   final QuestItemData quest;
   final VoidCallback onTap;

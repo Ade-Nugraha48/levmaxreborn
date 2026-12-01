@@ -1,5 +1,6 @@
 /// Hive Box Names & TypeId Registry
 /// Strict single source of truth for Hive Storage layer as locked in `docs/database_schema.md`.
+// Pusat pendaftaran nama Box dan typeId agar tidak bentrok antar model Hive (Modul 6)
 class HiveBoxes {
   HiveBoxes._();
 

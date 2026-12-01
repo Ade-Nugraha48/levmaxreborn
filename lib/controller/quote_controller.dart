@@ -11,9 +11,11 @@ class QuoteController extends GetxController {
   QuoteController({ApiService? apiService})
       : _apiService = apiService ?? ApiService();
 
+  // State reaktif untuk menyimpan quote hasil API dan status loading-nya (Modul 5 & 8)
   final Rxn<QuoteModel> quote = Rxn<QuoteModel>();
   final RxBool isLoading = true.obs;
 
+  // Lifecycle onInit() otomatis berjalan saat QuoteController dibuat oleh Binding
   @override
   void onInit() {
     super.onInit();

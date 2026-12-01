@@ -9,6 +9,7 @@ import '../../service/hive_service.dart';
 /// Screen 8: Achievements Page (System Honors)
 /// Displays summary HUD and the 8 System Achievements
 /// (Unlocked, Unlocked Rare with Neon Pink border, and Locked with mini progress bar).
+// Halaman daftar 8 Achievement: mengevaluasi progres pencapaian secara reaktif dari UserModel & QuestLogModel Hive
 class AchievementsPage extends StatelessWidget {
   const AchievementsPage({super.key});
 

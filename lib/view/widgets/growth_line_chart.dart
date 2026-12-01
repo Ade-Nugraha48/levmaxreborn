@@ -6,6 +6,7 @@ import '../../core/constants/app_text_styles.dart';
 
 /// Screen 6: Line Chart displaying user's growth trajectory over time.
 /// Renders safely even on Day 1 (0 stats / 1 data point).
+// Widget grafik garis perkembangan total stat harian menggunakan package fl_chart
 class GrowthLineChart extends StatelessWidget {
   final List<MapEntry<String, int>> snapshots;
 

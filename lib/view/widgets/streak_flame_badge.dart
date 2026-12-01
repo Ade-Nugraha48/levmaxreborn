@@ -9,6 +9,7 @@ import '../../core/constants/app_text_styles.dart';
 /// - 7-13 days: Orange (#F97316)
 /// - 14-29 days: Red (#EF4444)
 /// - >= 30 days: Purple (#A855F7)
+// Widget badge ikon api streak yang warnanya berubah sesuai tingkatan hari beruntun
 class StreakFlameBadge extends StatelessWidget {
   final int streakDays;
   final double iconSize;

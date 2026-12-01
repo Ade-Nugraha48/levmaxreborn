@@ -48,9 +48,11 @@ class StatsController extends GetxController {
     super.onInit();
     refreshStats();
     // Re-calculate whenever user profile updates in GetX
+    // Worker GetX (ever): hitung ulang metrik setiap kali UserController.user berubah
     ever(_userController.user, (_) => refreshStats());
 
     // Watch Hive box changes directly for real-time reactivity
+    // Memantau perubahan Box Hive (quest_logs & users) agar tab Attributes/Sejarah selalu sinkron
     try {
       if (Hive.isBoxOpen(HiveBoxes.questLogs)) {
         _questLogsSub =

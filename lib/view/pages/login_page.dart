@@ -10,6 +10,7 @@ import '../widgets/gothic_divider.dart';
 /// Screen 1: Login Page
 /// Wordmark LEVMAX, SYSTEM ACCESS + pink diamond divider,
 /// Username & Password inputs with eye toggle, CTA Neon Pink ENTER SYSTEM, link CREATE ACCOUNT.
+// Menggunakan GetView<AuthController> (StatelessWidget) agar otomatis terhubung ke AuthController tanpa Get.find() manual (Modul 8)
 class LoginPage extends GetView<AuthController> {
   const LoginPage({super.key});
 
@@ -64,6 +65,7 @@ class LoginPage extends GetView<AuthController> {
 
                     _buildInputLabel('PASSWORD'),
                     const SizedBox(height: 6),
+                    // Obx hanya me-rebuild TextField password saat ikon mata ditekan (Modul 8)
                     Obx(
                       () => TextField(
                         controller: controller.passwordController,

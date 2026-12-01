@@ -9,6 +9,7 @@ import '../controller/cardio_controller.dart';
 import '../controller/stats_controller.dart';
 
 /// App Bindings for GetX Dependency Injection
+// Binding awal (Modul 8): menyuntikkan UserController secara permanen agar data user tersedia di semua halaman
 class InitialBinding extends Bindings {
   @override
   void dependencies() {
@@ -16,6 +17,7 @@ class InitialBinding extends Bindings {
   }
 }
 
+// Binding untuk halaman Login & Register: pakai lazyPut+fenix agar AuthController dibuat saat butuh dan bisa dibuat ulang jika terhapus
 class AuthBinding extends Bindings {
   @override
   void dependencies() {
@@ -26,6 +28,7 @@ class AuthBinding extends Bindings {
   }
 }
 
+// Binding utama setelah login: mendaftarkan seluruh controller tab Home, Map, Stats, dan fitur detail
 class MainBinding extends Bindings {
   @override
   void dependencies() {

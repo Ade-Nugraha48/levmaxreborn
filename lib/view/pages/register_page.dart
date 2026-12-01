@@ -10,6 +10,7 @@ import '../widgets/gothic_divider.dart';
 /// Screen 2: Register Page
 /// Back arrow, sigil kubus pink, REGISTER, tagline DO YOU HAVE WHAT IT TAKES ?,
 /// Username, Password, Confirm Password, Consent Checkbox, CTA Neon Pink REGISTER.
+// Sama seperti LoginPage, berbagi AuthController yang di-inject oleh AuthBinding (Modul 8)
 class RegisterPage extends GetView<AuthController> {
   const RegisterPage({super.key});
 

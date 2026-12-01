@@ -11,6 +11,7 @@ import '../widgets/grid_background.dart';
 
 /// Screen 9: Workout Quest Execution Page
 /// Conforms to `stitch_exports/10_workout_quest.html` and `docs/design_blueprint.md`.
+// Halaman eksekusi Workout (Modul 3, 4, 8): menerima argumen gerakan via Get.arguments, mengelola counter set/reps & rest timer lokal
 class WorkoutDetailPage extends StatefulWidget {
   const WorkoutDetailPage({super.key});
 

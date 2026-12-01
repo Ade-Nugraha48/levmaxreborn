@@ -7,6 +7,7 @@ import 'app_colors.dart';
 /// 1. Cinzel (Serif Headings) - Titles, Ranks, CTA buttons (Uppercase with letterSpacing 1.5 - 2.5)
 /// 2. DotGothic16 (Gaming Telemetry & Numbers) - Level, quest ratio, timer, repetisi, points
 /// 3. Inter (Body & Utility) - Form input, guide description, small labels
+// Konfigurasi tipografi terpusat memakai google_fonts (Cinzel, DotGothic16, Inter)
 class AppTextStyles {
   AppTextStyles._();
 

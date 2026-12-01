@@ -3,6 +3,8 @@ import '../core/constants/hive_boxes.dart';
 
 part 'daily_quest_state_model.g.dart';
 
+// Model Hive untuk status penyelesaian 5 quest harian per user per tanggal (Modul 6: TypeId 3)
+// Disimpan dengan key "${username}_${date}" agar otomatis ter-reset setiap ganti hari
 @HiveType(typeId: HiveBoxes.dailyQuestStateTypeId)
 class DailyQuestStateModel extends HiveObject {
   @HiveField(0)
